@@ -1,173 +1,120 @@
- <div align="center">
+<title>Vishal Tyagi — GitHub README</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap">
 
-<a href="https://github.com/visty-exe">
-  <img src="./dark.svg" width="100%" alt="Vishal Tyagi — Developer"/>
-</a>
+<style>
+/* Layout: dark-first terminal aesthetic — monospace headers, clean grid, neon accent */
+:root {
+  --bg: #0d1117;
+  --bg-card: #161b22;
+  --bg-hover: #1c2128;
+  --border: #21262d;
+  --fg: #e6edf3;
+  --fg-muted: #7d8590;
+  --fg-subtle: #484f58;
+  --accent: #58a6ff;
+  --accent-green: #3fb950;
+  --accent-purple: #bc8cff;
+  --accent-orange: #d29922;
+  --accent-pink: #f78166;
+  --mono: 'JetBrains Mono', 'Courier New', monospace;
+  --sans: 'Inter', system-ui, sans-serif;
+  color-scheme: dark;
+}
 
-### Full Stack Developer · MERN · Java & DSA
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #ffffff;
+    --bg-card: #f6f8fa;
+    --bg-hover: #eaeef2;
+    --border: #d0d7de;
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --fg-subtle: #8c959f;
+    --accent: #0969da;
+    --accent-green: #1a7f37;
+    --accent-purple: #8250df;
+    --accent-orange: #9a6700;
+    --accent-pink: #cf222e;
+    color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-card: #f6f8fa;
+  --bg-hover: #eaeef2;
+  --border: #d0d7de;
+  --fg: #1f2328;
+  --fg-muted: #57606a;
+  --fg-subtle: #8c959f;
+  --accent: #0969da;
+  --accent-green: #1a7f37;
+  --accent-purple: #8250df;
+  --accent-orange: #9a6700;
+  --accent-pink: #cf222e;
+  color-scheme: light;
+}
 
-Building modern web applications and AI-powered products.
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-<a href="https://github.com/visty-exe">
-  <img src="https://img.shields.io/badge/GitHub-visty--exe-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/visty/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
-<a href="https://preplyapp.vercel.app/">
-  <img src="https://img.shields.io/badge/Preply-Live%20Demo-7C3AED?style=for-the-badge&logo=vercel" alt="Preply"/>
-</a>
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0;
+  min-height: 100vh;
+}
 
-</div>
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding-block: 48px 80px;
+}
 
----
+/* ── HEADER ── */
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 48px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--border);
+}
 
-## Contribution Activity
+.header-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
 
-<div align="center">
+.name-block {}
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--accent-green);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.name {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--fg);
+}
+.name span { color: var(--accent); }
 
-<img src="https://raw.githubusercontent.com/visty-exe/visty-exe/output/github-snake-dark.svg" alt="GitHub Contribution Graph" width="100%"/>
-
-</div>
-
----
-
-## About Me
-
-```javascript
-const vishal = {
-  role: "Full Stack Developer",
-  education: "B.Tech CSE @ RKGIT",
-  skills: ["JavaScript", "React", "Node.js", "Express", "MongoDB", "Java"],
-  interests: ["Full Stack Development", "Generative AI", "DSA"],
-  currentlyBuilding: "Preply — AI Interview Preparation Platform",
-  motto: "Learn. Build. Improve. Repeat."
-};
-```
-
-- Building full-stack applications and AI-powered products.
-- Focused on MERN development and Java-based problem solving.
-- Interested in creating practical solutions to real-world problems.
-
----
-
-## Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Languages"/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,materialui" alt="Frontend"/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend and databases"/>
-
-**Tools & Deployment**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,render" alt="Tools"/>
-
-</div>
-
----
-
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>Preply — AI Interview Prep</h3>
-      An AI-powered platform for resume analysis, mock interviews, interview feedback, and coding practice.
-      <br/><br/>
-      <strong>Tech:</strong> React, Node.js, Express, MongoDB, AI APIs
-      <br/><br/>
-      <a href="https://preplyapp.vercel.app/">Live Demo</a> ·
-      <a href="https://github.com/visty-exe/AI_Interview_Prep">Source Code</a>
-    </td>
-    <td width="50%">
-      <h3>Real-Time Chat Application</h3>
-      A messaging application with authentication, private chats, friend management, and real-time communication.
-      <br/><br/>
-      <strong>Tech:</strong> Node.js, Express, MongoDB, Socket.IO
-      <br/><br/>
-      <a href="https://chatnow-0stp.onrender.com/">Live Demo</a> ·
-      <a href="https://github.com/visty-exe/Real-Time-Chat-App">Source Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>MERN Blog Platform</h3>
-      A full-stack blogging application with posts, comments, and profile management.
-      <br/><br/>
-      <strong>Tech:</strong> React, Node.js, Express, MongoDB
-      <br/><br/>
-      <a href="https://mern-blog-platform-hisp-cyan.vercel.app/">Live Demo</a>
-    </td>
-    <td width="50%">
-      <h3>Real-Time Weather</h3>
-      A weather application with a responsive interface for displaying weather information.
-      <br/><br/>
-      <strong>Tech:</strong> JavaScript, HTML, CSS, Weather API
-      <br/><br/>
-      <a href="https://github.com/visty-exe/Real-Time-Weather">Source Code</a>
-    </td>
-  </tr>
-</table>
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=visty-exe&show_icons=true&hide_border=true&theme=github_dark" alt="GitHub Statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=visty-exe&layout=compact&hide_border=true&theme=github_dark" alt="Most Used Languages"/>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=visty-exe&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## Experience
-
-**Software Testing Intern — R Cube Green Technology**  
-*May – July 2026*
-
-- Gained practical exposure to software testing and quality assurance.
-
-**Web Development Training — Netcamp Solutions**  
-*February – March 2026*
-
-- Practiced web development fundamentals and application building.
-
----
-
-## Education
-
-**B.Tech in Computer Science & Engineering**  
-Raj Kumar Goel Institute of Technology (RKGIT) · 2024–2028
-
----
-
-## Profile Views
-
-<div align="center">
-
-<img src="https://view-counter.tobyhagan.com/?user=visty-exe" alt="Profile Views"/>
-
-
-*Thanks for visiting! Feel free to explore my repositories and connect.*
-
-<a href="https://github.com/visty-exe?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore%20Repositories-181717?style=for-the-badge&logo=github" alt="Explore repositories"/>
-</a>
-
-</div>
+.tagline {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--fg-muted);
+  margin-top: 8px;
+}
+.tagline em { color: var(--accent-purple); font-style: normal; }
